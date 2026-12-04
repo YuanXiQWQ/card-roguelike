@@ -79,6 +79,27 @@ test('co-op message captures preserve arbitrary player names and translate only 
     }
 });
 
+test('co-op action guidance and turn forecasts translate complete messages', () => {
+    const messages = [
+        'Select 1 to 5 cards to play a poker hand (3 energy). Playing ends your turn.',
+        'Costs 3 energy. Your hand is discarded and your turn ends.',
+        'Hit to take a card, or stand and the Ogre draws to 17. Losing costs 12 HP.',
+        'Costs 1 energy. Win: damage. Lose: Ogre hits you for 12.',
+        'Click End turn: Ogre deals 12; shield blocks 5; you lose 7 HP. Then play passes to your teammate.',
+    ];
+    for (const { id } of LOCALES.filter(locale => locale.id !== 'en-CA')) {
+        for (const source of messages) {
+            const translated = translate(source, id);
+            assert.notEqual(translated, source, `${id}: ${source}`);
+            assert.ok(!translated.includes('{'), `${id}: unresolved placeholder`);
+            for (const number of source.match(/\d+/g)) assert.ok(translated.includes(number), `${id}: ${number}`);
+            if (source.includes('Ogre')) assert.ok(translated.includes(translate('Ogre', id)), id);
+        }
+    }
+    assert.equal(translate(messages[1], 'zh-Hans'), '消耗 3 能量。弃掉整手牌并结束你的回合。');
+    assert.equal(translate(messages[4], 'zh-Hans'), '点击结束回合：食人魔造成 12 伤害；护盾抵挡 5；你损失 7 生命。然后轮到队友行动。');
+});
+
 test('poker lists show healing as an amount in the preview and co-op result', () => {
     const preview = 'Flush five: 777 damage and 77 healing and 77 shield';
     assert.equal(translate(preview, 'zh-Hans'), '同花五条: 777 伤害、77 治疗、77 护盾');

@@ -664,5 +664,10 @@
   "Jinxes": "灾厄",
   "Guidebook sections": "指南章节",
   "Hints": "提示",
-  "Deck": "牌库"
+  "Deck": "牌库",
+  "Select 1 to 5 cards to play a poker hand ({n} energy). Playing ends your turn.": "选择 1 到 5 张牌打出扑克牌型（{n} 能量）。出牌后结束你的回合。",
+  "Costs {n} energy. Your hand is discarded and your turn ends.": "消耗 {n} 能量。弃掉整手牌并结束你的回合。",
+  "Hit to take a card, or stand and the {enemy} draws to 17. Losing costs {n} HP.": "要牌可再拿一张牌，停牌后{enemy:t}会抽牌至 17 点。输了会损失 {n} 生命。",
+  "Costs {n} energy. Win: damage. Lose: {enemy} hits you for {nDamage}.": "消耗 {n} 能量。获胜造成伤害；失败时{enemy:t}对你造成 {nDamage} 伤害。",
+  "Click End turn: {enemy} deals {n}; shield blocks {nBlocked}; you lose {nDamage} HP. Then play passes to your teammate.": "点击结束回合：{enemy:t}造成 {n} 伤害；护盾抵挡 {nBlocked}；你损失 {nDamage} 生命。然后轮到队友行动。"
 }

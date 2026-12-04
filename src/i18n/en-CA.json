@@ -664,5 +664,10 @@
   "Jinxes": "Jinxes",
   "Guidebook sections": "Guidebook sections",
   "Hints": "Hints",
-  "Deck": "Deck"
+  "Deck": "Deck",
+  "Select 1 to 5 cards to play a poker hand ({n} energy). Playing ends your turn.": "Select 1 to 5 cards to play a poker hand ({n} energy). Playing ends your turn.",
+  "Costs {n} energy. Your hand is discarded and your turn ends.": "Costs {n} energy. Your hand is discarded and your turn ends.",
+  "Hit to take a card, or stand and the {enemy} draws to 17. Losing costs {n} HP.": "Hit to take a card, or stand and the {enemy} draws to 17. Losing costs {n} HP.",
+  "Costs {n} energy. Win: damage. Lose: {enemy} hits you for {nDamage}.": "Costs {n} energy. Win: damage. Lose: {enemy} hits you for {nDamage}.",
+  "Click End turn: {enemy} deals {n}; shield blocks {nBlocked}; you lose {nDamage} HP. Then play passes to your teammate.": "Click End turn: {enemy} deals {n}; shield blocks {nBlocked}; you lose {nDamage} HP. Then play passes to your teammate."
 }

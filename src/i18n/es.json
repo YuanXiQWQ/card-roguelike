@@ -664,5 +664,10 @@
   "Jinxes": "Infortunios",
   "Guidebook sections": "Secciones de la guía",
   "Hints": "Consejos",
-  "Deck": "Mazo"
+  "Deck": "Mazo",
+  "Select 1 to 5 cards to play a poker hand ({n} energy). Playing ends your turn.": "Selecciona de 1 a 5 cartas para jugar una mano de póquer ({n} de energía). Jugar termina tu turno.",
+  "Costs {n} energy. Your hand is discarded and your turn ends.": "Cuesta {n} de energía. Se descarta toda tu mano y termina tu turno.",
+  "Hit to take a card, or stand and the {enemy} draws to 17. Losing costs {n} HP.": "Pide otra carta o plántate para que {enemy:t} robe hasta llegar a 17. Perder cuesta {n} PV.",
+  "Costs {n} energy. Win: damage. Lose: {enemy} hits you for {nDamage}.": "Cuesta {n} de energía. Al ganar, causas daño. Al perder, {enemy:t} te causa {nDamage} de daño.",
+  "Click End turn: {enemy} deals {n}; shield blocks {nBlocked}; you lose {nDamage} HP. Then play passes to your teammate.": "Al terminar el turno, {enemy:t} causa {n} de daño; el escudo bloquea {nBlocked}; pierdes {nDamage} PV. Después juega tu compañero."
 }
