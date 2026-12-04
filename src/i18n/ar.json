@@ -664,5 +664,10 @@
   "Jinxes": "النحس",
   "Guidebook sections": "أقسام الدليل",
   "Hints": "التلميحات",
-  "Deck": "المجموعة"
+  "Deck": "المجموعة",
+  "Select 1 to 5 cards to play a poker hand ({n} energy). Playing ends your turn.": "اختر من 1 إلى 5 أوراق للعب يد بوكر ({n} طاقة). تنتهي نوبتك بعد اللعب.",
+  "Costs {n} energy. Your hand is discarded and your turn ends.": "التكلفة {n} طاقة. تُرمى جميع أوراق يدك وتنتهي نوبتك.",
+  "Hit to take a card, or stand and the {enemy} draws to 17. Losing costs {n} HP.": "اسحب ورقة أخرى أو توقف ليسحب {enemy:t} حتى 17. الخسارة تكلّفك {n} من الصحة.",
+  "Costs {n} energy. Win: damage. Lose: {enemy} hits you for {nDamage}.": "التكلفة {n} طاقة. الفوز يسبب ضررًا. عند الخسارة، يسبب لك {enemy:t} ضررًا بمقدار {nDamage}.",
+  "Click End turn: {enemy} deals {n}; shield blocks {nBlocked}; you lose {nDamage} HP. Then play passes to your teammate.": "عند إنهاء النوبة، يسبب {enemy:t} ضررًا بمقدار {n}؛ يصد الدرع {nBlocked}؛ وتفقد {nDamage} من الصحة. ثم تنتقل النوبة إلى زميلك."
 }

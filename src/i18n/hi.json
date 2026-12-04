@@ -664,5 +664,10 @@
   "Jinxes": "मनहूस पत्ते",
   "Guidebook sections": "गाइडबुक अनुभाग",
   "Hints": "संकेत",
-  "Deck": "डेक"
+  "Deck": "डेक",
+  "Select 1 to 5 cards to play a poker hand ({n} energy). Playing ends your turn.": "पोकर हाथ खेलने के लिए 1 से 5 पत्ते चुनें ({n} ऊर्जा)। खेलने के बाद आपकी बारी समाप्त हो जाती है।",
+  "Costs {n} energy. Your hand is discarded and your turn ends.": "{n} ऊर्जा लगती है। आपके हाथ के सभी पत्ते त्याग दिए जाते हैं और आपकी बारी समाप्त हो जाती है।",
+  "Hit to take a card, or stand and the {enemy} draws to 17. Losing costs {n} HP.": "एक और पत्ता लें या रुकें ताकि {enemy:t} 17 तक पत्ते खींचे। हारने पर {n} स्वास्थ्य घटता है।",
+  "Costs {n} energy. Win: damage. Lose: {enemy} hits you for {nDamage}.": "{n} ऊर्जा लगती है। जीतने पर नुकसान पहुँचाएँ। हारने पर {enemy:t} आपको {nDamage} नुकसान पहुँचाता है।",
+  "Click End turn: {enemy} deals {n}; shield blocks {nBlocked}; you lose {nDamage} HP. Then play passes to your teammate.": "बारी समाप्त करने पर {enemy:t} {n} नुकसान पहुँचाता है; ढाल {nBlocked} रोकती है; आपका {nDamage} स्वास्थ्य घटता है। फिर आपके साथी की बारी आती है।"
 }

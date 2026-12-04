@@ -664,5 +664,10 @@
   "Jinxes": "Poisses",
   "Guidebook sections": "Sections du guide",
   "Hints": "Conseils",
-  "Deck": "Pioche"
+  "Deck": "Pioche",
+  "Select 1 to 5 cards to play a poker hand ({n} energy). Playing ends your turn.": "Sélectionnez de 1 à 5 cartes pour jouer une main de poker ({n} énergie). Jouer termine votre tour.",
+  "Costs {n} energy. Your hand is discarded and your turn ends.": "Coûte {n} énergie. Votre main est défaussée et votre tour se termine.",
+  "Hit to take a card, or stand and the {enemy} draws to 17. Losing costs {n} HP.": "Tirez une carte ou restez pour que {enemy:t} tire jusqu’à 17. Une défaite coûte {n} PV.",
+  "Costs {n} energy. Win: damage. Lose: {enemy} hits you for {nDamage}.": "Coûte {n} énergie. Victoire : dégâts. Défaite : {enemy:t} vous inflige {nDamage} dégâts.",
+  "Click End turn: {enemy} deals {n}; shield blocks {nBlocked}; you lose {nDamage} HP. Then play passes to your teammate.": "Fin du tour : {enemy:t} inflige {n} dégâts ; le bouclier en bloque {nBlocked} ; vous perdez {nDamage} PV. Puis votre coéquipier joue."
 }

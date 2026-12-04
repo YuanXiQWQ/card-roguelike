@@ -664,5 +664,10 @@
   "Jinxes": "ਬਦਕਿਸਮਤੀ",
   "Guidebook sections": "ਗਾਈਡਬੁੱਕ ਭਾਗ",
   "Hints": "ਸੁਝਾਅ",
-  "Deck": "ਡੈੱਕ"
+  "Deck": "ਡੈੱਕ",
+  "Select 1 to 5 cards to play a poker hand ({n} energy). Playing ends your turn.": "ਪੋਕਰ ਹੱਥ ਖੇਡਣ ਲਈ 1 ਤੋਂ 5 ਪੱਤੇ ਚੁਣੋ ({n} ਊਰਜਾ)। ਖੇਡਣ ਨਾਲ ਤੁਹਾਡੀ ਵਾਰੀ ਮੁੱਕ ਜਾਂਦੀ ਹੈ।",
+  "Costs {n} energy. Your hand is discarded and your turn ends.": "{n} ਊਰਜਾ ਲੱਗਦੀ ਹੈ। ਤੁਹਾਡੇ ਹੱਥ ਦੇ ਸਾਰੇ ਪੱਤੇ ਛੱਡ ਦਿੱਤੇ ਜਾਂਦੇ ਹਨ ਅਤੇ ਤੁਹਾਡੀ ਵਾਰੀ ਮੁੱਕ ਜਾਂਦੀ ਹੈ।",
+  "Hit to take a card, or stand and the {enemy} draws to 17. Losing costs {n} HP.": "ਇੱਕ ਹੋਰ ਪੱਤਾ ਲਓ ਜਾਂ ਰੁਕੋ ਤਾਂ ਕਿ {enemy:t} 17 ਤੱਕ ਪੱਤੇ ਲਵੇ। ਹਾਰਨ ਨਾਲ {n} ਜੀਵਨ ਘਟਦਾ ਹੈ।",
+  "Costs {n} energy. Win: damage. Lose: {enemy} hits you for {nDamage}.": "{n} ਊਰਜਾ ਲੱਗਦੀ ਹੈ। ਜਿੱਤਣ 'ਤੇ ਨੁਕਸਾਨ ਪਹੁੰਚਾਓ। ਹਾਰਨ 'ਤੇ {enemy:t} ਤੁਹਾਨੂੰ {nDamage} ਨੁਕਸਾਨ ਪਹੁੰਚਾਉਂਦਾ ਹੈ।",
+  "Click End turn: {enemy} deals {n}; shield blocks {nBlocked}; you lose {nDamage} HP. Then play passes to your teammate.": "ਵਾਰੀ ਖ਼ਤਮ ਕਰਨ 'ਤੇ {enemy:t} {n} ਨੁਕਸਾਨ ਪਹੁੰਚਾਉਂਦਾ ਹੈ; ਢਾਲ {nBlocked} ਰੋਕਦੀ ਹੈ; ਤੁਹਾਡਾ {nDamage} ਜੀਵਨ ਘਟਦਾ ਹੈ। ਫਿਰ ਤੁਹਾਡੇ ਸਾਥੀ ਦੀ ਵਾਰੀ ਆਉਂਦੀ ਹੈ।"
 }

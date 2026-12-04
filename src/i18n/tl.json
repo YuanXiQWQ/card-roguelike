@@ -664,5 +664,10 @@
   "Jinxes": "Mga Malas na Baraha",
   "Guidebook sections": "Mga seksyon ng gabay",
   "Hints": "Mga pahiwatig",
-  "Deck": "Deck"
+  "Deck": "Deck",
+  "Select 1 to 5 cards to play a poker hand ({n} energy). Playing ends your turn.": "Pumili ng 1 hanggang 5 baraha para maglaro ng poker hand ({n} enerhiya). Matatapos ang turno mo pagkatapos maglaro.",
+  "Costs {n} energy. Your hand is discarded and your turn ends.": "Nagkakahalaga ng {n} enerhiya. Itatapon ang lahat ng baraha sa kamay mo at matatapos ang turno mo.",
+  "Hit to take a card, or stand and the {enemy} draws to 17. Losing costs {n} HP.": "Kumuha ng isa pang baraha, o huminto para bumunot ang {enemy:t} hanggang 17. Kapag natalo, mababawasan ka ng {n} buhay.",
+  "Costs {n} energy. Win: damage. Lose: {enemy} hits you for {nDamage}.": "Nagkakahalaga ng {n} enerhiya. Kapag nanalo, magdudulot ka ng pinsala. Kapag natalo, magdudulot ang {enemy:t} ng {nDamage} pinsala sa iyo.",
+  "Click End turn: {enemy} deals {n}; shield blocks {nBlocked}; you lose {nDamage} HP. Then play passes to your teammate.": "Sa pagtatapos ng turno, magdudulot ang {enemy:t} ng {n} pinsala; haharangin ng kalasag ang {nBlocked}; mababawasan ka ng {nDamage} buhay. Pagkatapos, turno na ng kakampi mo."
 }
